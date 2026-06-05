@@ -1,0 +1,6 @@
+[Unit]
+Description=System Healthcheck Automation
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/healthcheck.sh
